@@ -1,0 +1,13 @@
+- name: Sauvegarde des configs des switchs sur le TFTP de MGMTCLT
+  hosts: switchs
+  gather_facts: no
+  tasks:
+    - name: copy running-config vers tftp://10.10.99.3
+      cisco.ios.ios_command:
+        commands:
+          - command: "copy running-config tftp://10.10.99.3/{{ inventory_hostname }}.cfg"
+            prompt: ["Address or name", "Destination filename"]
+            answer: ["10.10.99.3", "{{ inventory_hostname }}.cfg"]
+            check_all: true
+      register: res
+    - debug: var=res.stdout_lines

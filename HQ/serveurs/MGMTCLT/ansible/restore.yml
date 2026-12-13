@@ -1,0 +1,16 @@
+# ansible-playbook restore.yml -k -l CORESW1
+- name: Restauration de la config d'un switch depuis le TFTP de MGMTCLT
+  hosts: switchs
+  gather_facts: no
+  tasks:
+    - name: copy tftp vers running-config
+      cisco.ios.ios_command:
+        commands:
+          - command: "copy tftp://10.10.99.3/{{ inventory_hostname }}.cfg running-config"
+            prompt: ["Destination filename"]
+            answer: ["running-config"]
+      register: res
+    - debug: var=res.stdout_lines
+    - name: write memory
+      cisco.ios.ios_command:
+        commands: ["write memory"]

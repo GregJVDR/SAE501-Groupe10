@@ -1,0 +1,8 @@
+- name: Version de l'OS des switchs
+  hosts: switchs
+  gather_facts: no
+  tasks:
+    - cisco.ios.ios_facts:
+        gather_subset: min
+    - debug:
+        msg: "{{ inventory_hostname }} : {{ ansible_net_model }} - IOS {{ ansible_net_version }} - {{ ansible_net_image }}"

@@ -1,0 +1,8 @@
+- name: Etat up/down des interfaces des switchs
+  hosts: switchs
+  gather_facts: no
+  tasks:
+    - cisco.ios.ios_command:
+        commands: ["show ip interface brief"]
+      register: res
+    - debug: var=res.stdout_lines[0]

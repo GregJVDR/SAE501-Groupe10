@@ -1,0 +1,8 @@
+- name: Parametres d'environnement des 3750 (temperature, ventilateurs, alim)
+  hosts: coresw
+  gather_facts: no
+  tasks:
+    - cisco.ios.ios_command:
+        commands: ["show env all"]
+      register: res
+    - debug: var=res.stdout_lines[0]
