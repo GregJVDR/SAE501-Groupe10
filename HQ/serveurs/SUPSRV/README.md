@@ -1,12 +1,10 @@
 # SUPSRV - supervision (Zabbix)
 
-**Etat : En cours.** VLAN 99 Management, 10.10.99.1. Responsable : Grégoire.
+**Etat : Fait.** VLAN 99 Management, 10.10.99.1. Responsable : Grégoire.
 
-| Elément | Avancement |
+| Elément | Ce qui est fait |
 |---|---|
-| Zabbix 7.0 | installé (serveur + interface web) |
-| Switchs et routeurs Cisco | SNMP en lecture seule sur les 6 équipements (communauté `<masqué>`) |
-| ESXi | ajouté dans la supervision |
-| Alertes | envoi d'un mail en cas de problème, configuré |
-
-Reste : faire les tests et les captures pour les jalons 40 et 41.
+| Zabbix 7.0 | serveur + interface web |
+| Switchs et routeurs Cisco | supervisés en SNMP lecture seule sur les 6 équipements (communauté `<masqué>`) |
+| ESXi | supervisé |
+| Alertes | envoi d'un mail quand un équipement a un problème |
