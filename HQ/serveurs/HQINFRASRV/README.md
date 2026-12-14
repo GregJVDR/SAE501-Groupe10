@@ -4,11 +4,12 @@ Debian 13, VM sur l'ESXi, 10.10.10.3/24 (VLAN 10 Servers).
 
 | Service | Ce qui est fait |
 |---|---|
-| DHCP (isc-dhcp-server) | serveur **primaire** en failover avec HQMAILSRV. VLAN 20 : .50 à .200, bail 2 h, DNS 10.10.10.1, NTP 10.10.10.3. VLAN 99 : .50 à .79 |
+| DHCP (isc-dhcp-server) | serveur **primaire** en failover avec HQMAILSRV. VLAN 20 : .50 à .200, bail 2 h (testé avec le poste HQCLT, joint au domaine), DNS 10.10.10.1, NTP 10.10.10.3. VLAN 99 : .50 à .79 |
 | NTP (chrony) | serveur de temps du site, avec clé symétrique (ID 42, valeur `<masqué>`), autorise 10.10.10/20/99 |
 | Stockage (LVM) | groupe `vgstorage` (2 disques) : `lvdatastorage` 2 Go monté sur /srv/datastorage, `lviscsi` 2 Go pour l'iSCSI |
 | iSCSI | cible LIO du noyau (script `cible-iscsi.sh` + service systemd), IQN `iqn.2026-12.org.wsl2025:hqinfrasrv.backup`, accès autorisé seulement à HQMAILSRV |
-| Samba | membre du domaine HQ (winbind). Partage Public en lecture seule (exe et zip refusés), partage Private caché pour tom, emma et jean |
+| Samba | Partage Public en lecture seule (exe et zip refusés), partage Private caché pour tom, emma et jean, accessible seulement depuis les réseaux HQ |
+| Intégration AD (jalon 55) | serveur Linux membre du domaine hq.wsl2025.org avec winbind : les comptes AD peuvent se connecter |
 | OpenVPN | serveur UDP 4443, authentification par compte AD (PAM winbind), certificat signé par WSFR-SUB-CA |
 
 ## Extrait de /etc/openvpn/server/server.conf

@@ -5,9 +5,9 @@
 
 **BUT3 Réseaux & Télécoms - IUT Belfort-Montbéliard - décembre 2026**
 
-![Jalons validés](https://img.shields.io/badge/jalons_valid%C3%A9s-30%20%2F%2049-2ea44f?style=for-the-badge)
-![En cours](https://img.shields.io/badge/en_cours-11-f0ad4e?style=for-the-badge)
-![A faire](https://img.shields.io/badge/%C3%A0_faire-8-lightgrey?style=for-the-badge)
+![Jalons validés](https://img.shields.io/badge/jalons_valid%C3%A9s-31%20%2F%2049-2ea44f?style=for-the-badge)
+![En cours](https://img.shields.io/badge/en_cours-14-f0ad4e?style=for-the-badge)
+![A faire](https://img.shields.io/badge/%C3%A0_faire-4-lightgrey?style=for-the-badge)
 ![Démo](https://img.shields.io/badge/d%C3%A9mo-16%2F12%2F2026-blue?style=for-the-badge)
 
 *Dylan · Grégoire · Flavio · Pierre*
@@ -146,9 +146,9 @@ flowchart LR
 ## Avancement des jalons
 
 ```
-Validés   ███████████████████████████████░░░░░░░░░░░░░░░░░░░   30 / 49   (61 %)
-En cours  ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   11 / 49
-A faire   ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    8 / 49
+Validés   ████████████████████████████████░░░░░░░░░░░░░░░░░░   31 / 49   (63 %)
+En cours  ██████████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   14 / 49
+A faire   ████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4 / 49
 ```
 
 ✅ validé  ·  🟠 en cours  ·  ⬜ à faire  —  *mise à jour du 14/12/2026* (les jalons 49 à 54 sont ceux du parcours IoM, pas le nôtre)
@@ -176,7 +176,7 @@ A faire   ████████░░░░░░░░░░░░░░░�
 | ✅ | J13 HSRP switchs |
 | ✅ | J14 HSRP EDGE |
 | ✅ | J15 NAT EDGE / WANRTR |
-| ⬜ | J16 Accès DMZ |
+| 🟠 | J16 Accès DMZ |
 | ✅ | J17 NAT/PAT VPN |
 | 🟠 | J48 Filtrage REMFW |
 
@@ -215,15 +215,15 @@ A faire   ████████░░░░░░░░░░░░░░░�
 | ✅ | J31 HQMAILSRV SMTP/IMAP |
 | ✅ | J32 HQMAILSRV webmail |
 | ✅ | J33 DHCP failover HQ |
-| ⬜ | J34 HQFWSRV accès DMZ |
-| ⬜ | J35 HQFWSRV filtrage |
+| 🟠 | J34 HQFWSRV accès DMZ |
+| 🟠 | J35 HQFWSRV filtrage |
 | 🟠 | J36 Certificats partout |
 | ✅ | J37 Ansible : version, environnement, interfaces |
 | ✅ | J38 Ansible : sauvegarde / restauration TFTP |
 | ✅ | J39 Ansible : NTP |
 | 🟠 | J40 SUPSRV |
 | 🟠 | J41 SUPSRV |
-| ⬜ | J55 Intégration Linux dans l'AD |
+| ✅ | J55 Intégration Linux dans l'AD |
 
 </td><td>
 
@@ -263,14 +263,14 @@ A faire   ████████░░░░░░░░░░░░░░░�
 
 | Serveur | Site | Fiche | Responsable | Etat | Mise à jour |
 |---|---|---|---|---|---|
-| DCWSL | 🏢 HQ | - | Pierre | ✅ Fait | 11/12 |
+| DCWSL | 🏢 HQ | [fiche](HQ/serveurs/DCWSL/README.md) | Pierre | ✅ Fait | 14/12 |
 | HQDCSRV | 🏢 HQ | [fiche](HQ/serveurs/HQDCSRV/README.md) | Pierre | 🟠 En cours | 14/12 |
-| HQINFRASRV | 🏢 HQ | [fiche](HQ/serveurs/HQINFRASRV/README.md) | Pierre | ✅ Fait | 13/12 |
+| HQINFRASRV | 🏢 HQ | [fiche](HQ/serveurs/HQINFRASRV/README.md) | Pierre | ✅ Fait | 14/12 |
 | HQMAILSRV | 🏢 HQ | [fiche](HQ/serveurs/HQMAILSRV/README.md) | Grégoire | ✅ Fait | 11/12 |
-| HQFWSRV | 🏢 HQ | [fiche](HQ/serveurs/HQFWSRV/README.md) | Flavio | ⬜ A faire | - |
+| HQFWSRV | 🏢 HQ | [fiche](HQ/serveurs/HQFWSRV/README.md) | Flavio | 🟠 A tester | 14/12 |
 | HQWEBSRV | 🏢 HQ | [fiche](HQ/serveurs/HQWEBSRV/README.md) | Dylan | 🟠 En cours | 14/12 |
 | MGMTCLT | 🏢 HQ | [playbooks Ansible](HQ/serveurs/MGMTCLT/) | Dylan | ✅ Fait | 13/12 |
-| SUPSRV | 🏢 HQ | - | Grégoire | 🟠 En cours | 14/12 |
+| SUPSRV | 🏢 HQ | [fiche](HQ/serveurs/SUPSRV/README.md) | Grégoire | 🟠 En cours | 14/12 |
 | REMDCSRV | 🏠 REMOTE | [fiche](REMOTE/serveurs/REMDCSRV/README.md) | Pierre | ⬜ A faire | - |
 | REMINFRASRV | 🏠 REMOTE | [fiche](REMOTE/serveurs/REMINFRASRV/README.md) | Flavio | ✅ Fait | 13/12 |
 | DNSSRV | 🌐 INTERNET | [fiche](INTERNET/serveurs/DNSSRV/README.md) | Flavio | ✅ Fait | 10/12 |
@@ -320,7 +320,7 @@ Tout le monde : plan d'adressage, tests, démo et rapport.
 | Annuaire | forêt wsl2025.org + domaines enfants hq et rem, DNS signé DNSSEC, DFS (GPO en cours) |
 | Certificats | CA racine WSFR-ROOT-CA (DNSSRV) + CA intermédiaire WSFR-SUB-CA (HQDCSRV) |
 | Services | DHCP en failover (HQ et Remote), mail SMTPS/IMAPS + webmail, IIS + RDS, web HA Docker, FTPS |
-| Sécurité | pfSense, fail2ban, NTP avec clé, VPN OpenVPN avec compte AD (nftables sur HQFWSRV à venir) |
+| Sécurité | pfSense, fail2ban, NTP avec clé, VPN OpenVPN avec compte AD (nftables sur HQFWSRV en test) |
 | Automatisation | Ansible (sauvegarde / restauration des switchs, NTP, inventaire) |
 
 ---
