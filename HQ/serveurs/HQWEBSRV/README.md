@@ -1,12 +1,12 @@
 # HQWEBSRV - site web IIS et bureau à distance (RDS)
 
-Windows Server 2025, membre de hq.wsl2025.org, 10.10.30.1/24 (DMZ interne derrière HQFWSRV).
+**Etat : En cours.** Windows Server 2025, membre de hq.wsl2025.org, 10.10.30.1/24 (DMZ interne derrière HQFWSRV).
 
-| Service | Ce qui est fait |
+| Service | Avancement |
 |---|---|
-| Site www | "Default Web Site", https://www.wsl2025.org, http redirige en 301 vers https |
-| Site authentication | https://authentication.wsl2025.org, anonyme désactivé, authentification Windows, accès autorisé seulement au groupe HQ\Sales (autres = 401) |
-| Certificat | modèle WSFR_Services de WSFR-SUB-CA (www, wsl2025.org, authentication, hqwebsrv) |
-| RDS | déploiement complet sur HQWEBSRV, collection "Bureautique", RemoteApps LibreOffice Writer et Calc dans https://hqwebsrv.hq.wsl2025.org/RDWeb |
+| Site www | IIS installé, page "Bienvenue sur www.wsl2025.org" |
+| Site authentication | site créé, authentification Windows, accès limité au groupe HQ\Sales |
+| Certificat | modèle WSFR_Services de WSFR-SUB-CA |
+| RDS | déploiement en cours (collection "Bureautique", Writer et Calc dans RDWeb) |
 
-Publication sur Internet : DNAT de HQFWSRV (217.10.160.1 vers 10.10.30.1, ports 80/443/3389).
+Reste : finir les tests depuis l'extérieur (passe par HQFWSRV, pas encore prêt).

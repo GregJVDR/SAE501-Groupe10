@@ -5,8 +5,8 @@
 
 **BUT3 Réseaux & Télécoms - IUT Belfort-Montbéliard - décembre 2026**
 
-![Jalons validés](https://img.shields.io/badge/jalons_valid%C3%A9s-35%20%2F%2049-2ea44f?style=for-the-badge)
-![En cours](https://img.shields.io/badge/en_cours-6-f0ad4e?style=for-the-badge)
+![Jalons validés](https://img.shields.io/badge/jalons_valid%C3%A9s-30%20%2F%2049-2ea44f?style=for-the-badge)
+![En cours](https://img.shields.io/badge/en_cours-11-f0ad4e?style=for-the-badge)
 ![A faire](https://img.shields.io/badge/%C3%A0_faire-8-lightgrey?style=for-the-badge)
 ![Démo](https://img.shields.io/badge/d%C3%A9mo-16%2F12%2F2026-blue?style=for-the-badge)
 
@@ -146,12 +146,12 @@ flowchart LR
 ## Avancement des jalons
 
 ```
-Validés   ████████████████████████████████████░░░░░░░░░░░░░░   35 / 49   (71 %)
-En cours  ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    6 / 49
+Validés   ███████████████████████████████░░░░░░░░░░░░░░░░░░░   30 / 49   (61 %)
+En cours  ███████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   11 / 49
 A faire   ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    8 / 49
 ```
 
-✅ validé  ·  🟠 en cours  ·  ⬜ à faire  —  *mise à jour du 13/12/2026* (les jalons 49 à 54 sont ceux du parcours IoM, pas le nôtre)
+✅ validé  ·  🟠 en cours  ·  ⬜ à faire  —  *mise à jour du 14/12/2026* (les jalons 49 à 54 sont ceux du parcours IoM, pas le nôtre)
 
 <table>
 <tr><th>Gestion de projet</th><th>Réseau</th><th>Virtualisation</th></tr>
@@ -162,31 +162,31 @@ A faire   ████████░░░░░░░░░░░░░░░�
 | ✅ | J1 Carte mentale |
 | ✅ | J2 Kanban Vikunja |
 | ✅ | J3 Gantt Vikunja |
-| ✅ | J4 Gestion de configuration (ce dépôt) |
+| 🟠 | J4 Gestion de configuration (ce dépôt) |
 | ✅ | J5 Plan d'adressage |
 
 </td><td>
 
 | | Jalon |
 |---|---|
-| ⬜ | J7 Simulation VLAN (Packet Tracer) |
+| ✅ | J7 Simulation VLAN (Packet Tracer) |
 | ✅ | J8 Simulation OSPF/BGP (GNS3) |
 | ✅ | J10 Déploiement VLAN |
 | ✅ | J12 OSPF / BGP |
 | ✅ | J13 HSRP switchs |
 | ✅ | J14 HSRP EDGE |
 | ✅ | J15 NAT EDGE / WANRTR |
-| ✅ | J16 Accès DMZ |
+| ⬜ | J16 Accès DMZ |
 | ✅ | J17 NAT/PAT VPN |
-| ✅ | J48 Filtrage REMFW |
+| 🟠 | J48 Filtrage REMFW |
 
 </td><td>
 
 | | Jalon |
 |---|---|
-| ⬜ | J6 Installation ESXi |
-| ⬜ | J9 vSwitch / groupes de ports |
-| ⬜ | J11 ESXi + VLAN |
+| ✅ | J6 Installation ESXi |
+| ✅ | J9 vSwitch / groupes de ports |
+| ✅ | J11 ESXi + VLAN |
 
 </td></tr>
 <tr><th>Site INTERNET</th><th>Site HQ</th><th>Site REMOTE</th></tr>
@@ -203,38 +203,38 @@ A faire   ████████░░░░░░░░░░░░░░░�
 
 | | Jalon |
 |---|---|
-| ✅ | J22 HQDCSRV AD |
+| 🟠 | J22 HQDCSRV AD |
 | 🟠 | J23 HQDCSRV fichiers |
-| ⬜ | J24 HQDCSRV GPO |
+| 🟠 | J24 HQDCSRV GPO |
 | 🟠 | J25 HQDCSRV ADCS |
-| 🟠 | J26 HQINFRASRV DHCP |
-| 🟠 | J27 HQINFRASRV fichiers |
+| ✅ | J26 HQINFRASRV DHCP |
+| ✅ | J27 HQINFRASRV fichiers |
 | ✅ | J28 HQINFRASRV VPN |
-| ✅ | J29 HQWEBSRV web |
-| ✅ | J30 HQWEBSRV RDS |
+| 🟠 | J29 HQWEBSRV web |
+| 🟠 | J30 HQWEBSRV RDS |
 | ✅ | J31 HQMAILSRV SMTP/IMAP |
 | ✅ | J32 HQMAILSRV webmail |
 | ✅ | J33 DHCP failover HQ |
-| ✅ | J34 HQFWSRV accès DMZ |
-| ✅ | J35 HQFWSRV filtrage |
-| ✅ | J36 Certificats partout |
+| ⬜ | J34 HQFWSRV accès DMZ |
+| ⬜ | J35 HQFWSRV filtrage |
+| 🟠 | J36 Certificats partout |
 | ✅ | J37 Ansible : version, environnement, interfaces |
 | ✅ | J38 Ansible : sauvegarde / restauration TFTP |
 | ✅ | J39 Ansible : NTP |
-| ⬜ | J40 SUPSRV |
-| ⬜ | J41 SUPSRV |
+| 🟠 | J40 SUPSRV |
+| 🟠 | J41 SUPSRV |
 | ⬜ | J55 Intégration Linux dans l'AD |
 
 </td><td>
 
 | | Jalon |
 |---|---|
-| ✅ | J42 REMDCSRV DHCP |
-| ✅ | J43 REMDCSRV AD + DNS |
-| 🟠 | J44 REMDCSRV partages |
+| ⬜ | J42 REMDCSRV DHCP |
+| ⬜ | J43 REMDCSRV AD + DNS |
+| ⬜ | J44 REMDCSRV partages |
 | ✅ | J45 REMINFRASRV DNS secondaire |
-| 🟠 | J46 REMINFRASRV partages |
-| ✅ | J47 DHCP failover Remote |
+| ✅ | J46 REMINFRASRV partages |
+| ⬜ | J47 DHCP failover Remote |
 
 </td></tr>
 </table>
@@ -254,7 +254,7 @@ A faire   ████████░░░░░░░░░░░░░░░�
 | EDGE1 | 🏢 HQ | [HQ/reseau/EDGE1.cfg](HQ/reseau/EDGE1.cfg) | Dylan | ✅ Fait | 08/12 |
 | EDGE2 | 🏢 HQ | [HQ/reseau/EDGE2.cfg](HQ/reseau/EDGE2.cfg) | Dylan | ✅ Fait | 08/12 |
 | WANRTR | 🌐 INTERNET | [INTERNET/reseau/WANRTR.cfg](INTERNET/reseau/WANRTR.cfg) | Grégoire | ✅ Fait | 08/12 |
-| REMFW | 🏠 REMOTE | [REMOTE/reseau/REMFW.md](REMOTE/reseau/REMFW.md) | Flavio | ✅ Fait | 10/12 |
+| REMFW | 🏠 REMOTE | [REMOTE/reseau/REMFW.md](REMOTE/reseau/REMFW.md) | Flavio | 🟠 En cours | 14/12 |
 | HQWLC | 🏢 HQ | - | Pierre | ⬜ A faire | - |
 
 > Les configs Cisco sont celles de la phase 2 (08/12). Ajouts faits depuis : VLAN 666 (blackhole) sur les ports libres des cœurs, route vers la DMZ via HQFWSRV, NTP. Elles seront remplacées par les sauvegardes Ansible (backup.yml).
@@ -264,15 +264,15 @@ A faire   ████████░░░░░░░░░░░░░░░�
 | Serveur | Site | Fiche | Responsable | Etat | Mise à jour |
 |---|---|---|---|---|---|
 | DCWSL | 🏢 HQ | - | Pierre | ✅ Fait | 11/12 |
-| HQDCSRV | 🏢 HQ | [fiche](HQ/serveurs/HQDCSRV/README.md) | Pierre | 🟠 En cours (GPO, ADCS) | 11/12 |
-| HQINFRASRV | 🏢 HQ | [fiche](HQ/serveurs/HQINFRASRV/README.md) | Pierre | 🟠 En cours (preuves DHCP, fichiers) | 11/12 |
+| HQDCSRV | 🏢 HQ | [fiche](HQ/serveurs/HQDCSRV/README.md) | Pierre | 🟠 En cours | 14/12 |
+| HQINFRASRV | 🏢 HQ | [fiche](HQ/serveurs/HQINFRASRV/README.md) | Pierre | ✅ Fait | 13/12 |
 | HQMAILSRV | 🏢 HQ | [fiche](HQ/serveurs/HQMAILSRV/README.md) | Grégoire | ✅ Fait | 11/12 |
-| HQFWSRV | 🏢 HQ | [fiche](HQ/serveurs/HQFWSRV/README.md) | Flavio | ✅ Fait | 11/12 |
-| HQWEBSRV | 🏢 HQ | [fiche](HQ/serveurs/HQWEBSRV/README.md) | Dylan | ✅ Fait | 11/12 |
+| HQFWSRV | 🏢 HQ | [fiche](HQ/serveurs/HQFWSRV/README.md) | Flavio | ⬜ A faire | - |
+| HQWEBSRV | 🏢 HQ | [fiche](HQ/serveurs/HQWEBSRV/README.md) | Dylan | 🟠 En cours | 14/12 |
 | MGMTCLT | 🏢 HQ | [playbooks Ansible](HQ/serveurs/MGMTCLT/) | Dylan | ✅ Fait | 13/12 |
-| SUPSRV | 🏢 HQ | - | Grégoire | ⬜ A faire | - |
-| REMDCSRV | 🏠 REMOTE | [fiche](REMOTE/serveurs/REMDCSRV/README.md) | Pierre | 🟠 En cours (preuves DFS) | 13/12 |
-| REMINFRASRV | 🏠 REMOTE | [fiche](REMOTE/serveurs/REMINFRASRV/README.md) | Flavio | 🟠 En cours (preuves DFS) | 13/12 |
+| SUPSRV | 🏢 HQ | - | Grégoire | 🟠 En cours | 14/12 |
+| REMDCSRV | 🏠 REMOTE | [fiche](REMOTE/serveurs/REMDCSRV/README.md) | Pierre | ⬜ A faire | - |
+| REMINFRASRV | 🏠 REMOTE | [fiche](REMOTE/serveurs/REMINFRASRV/README.md) | Flavio | ✅ Fait | 13/12 |
 | DNSSRV | 🌐 INTERNET | [fiche](INTERNET/serveurs/DNSSRV/README.md) | Flavio | ✅ Fait | 10/12 |
 | INETSRV | 🌐 INTERNET | [fiche](INTERNET/serveurs/INETSRV/README.md) | Flavio | ✅ Fait | 10/12 |
 
@@ -280,9 +280,9 @@ A faire   ████████░░░░░░░░░░░░░░░�
 
 | Elément | Etat |
 |---|---|
-| ESXi du HQ (VM HQ) | 🟠 VM en place, preuves des jalons 6, 9 et 11 à faire |
+| ESXi du HQ (VM HQ) | ✅ Fait (jalons 6, 9, 11) |
 | Proxmox site INTERNET (DNSSRV, INETSRV, INETCLT, VPNCLT) | ✅ Fait |
-| Proxmox site REMOTE (REMFW, REMDCSRV, REMINFRASRV, REMCLT) | ✅ Fait |
+| Proxmox site REMOTE (REMFW, REMDCSRV, REMINFRASRV, REMCLT) | 🟠 En cours |
 
 ---
 
@@ -317,10 +317,10 @@ Tout le monde : plan d'adressage, tests, démo et rapport.
 |---|---|
 | Switching | VLAN, VTP, trunks, LACP, Rapid-PVST, port-security, HSRP avec suivi IP SLA |
 | Routage | OSPF avec MD5, eBGP / iBGP, VRF sur WANRTR, NAT / PAT, script EEM |
-| Annuaire | forêt wsl2025.org + domaines enfants hq et rem, DNS signé DNSSEC, GPO, DFS |
+| Annuaire | forêt wsl2025.org + domaines enfants hq et rem, DNS signé DNSSEC, DFS (GPO en cours) |
 | Certificats | CA racine WSFR-ROOT-CA (DNSSRV) + CA intermédiaire WSFR-SUB-CA (HQDCSRV) |
 | Services | DHCP en failover (HQ et Remote), mail SMTPS/IMAPS + webmail, IIS + RDS, web HA Docker, FTPS |
-| Sécurité | nftables, pfSense, fail2ban, NTP avec clé, VPN OpenVPN avec compte AD |
+| Sécurité | pfSense, fail2ban, NTP avec clé, VPN OpenVPN avec compte AD (nftables sur HQFWSRV à venir) |
 | Automatisation | Ansible (sauvegarde / restauration des switchs, NTP, inventaire) |
 
 ---
@@ -358,5 +358,5 @@ SAE501-Groupe10/
 
 <div align="center">
 <br>
-<sub>SAE501 · Groupe 10 · BUT3 R&T · IUT Belfort-Montbéliard · dernière mise à jour : 13/12/2026</sub>
+<sub>SAE501 · Groupe 10 · BUT3 R&T · IUT Belfort-Montbéliard · dernière mise à jour : 14/12/2026</sub>
 </div>
