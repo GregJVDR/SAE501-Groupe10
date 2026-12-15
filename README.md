@@ -5,8 +5,8 @@
 
 **BUT3 Réseaux & Télécoms - IUT Belfort-Montbéliard - décembre 2026**
 
-![Jalons validés](https://img.shields.io/badge/jalons_valid%C3%A9s-47%20%2F%2049-2ea44f?style=for-the-badge)
-![En cours](https://img.shields.io/badge/en_cours-2-f0ad4e?style=for-the-badge)
+![Jalons validés](https://img.shields.io/badge/jalons_valid%C3%A9s-49%20%2F%2049-2ea44f?style=for-the-badge)
+![En cours](https://img.shields.io/badge/en_cours-0-f0ad4e?style=for-the-badge)
 ![A faire](https://img.shields.io/badge/%C3%A0_faire-0-lightgrey?style=for-the-badge)
 ![Démo](https://img.shields.io/badge/d%C3%A9mo-16%2F12%2F2026-blue?style=for-the-badge)
 
@@ -146,12 +146,14 @@ flowchart LR
 ## Avancement des jalons
 
 ```
-Validés   ████████████████████████████████████████████████░░   47 / 49   (96 %)
-En cours  ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2 / 49
+Validés   ██████████████████████████████████████████████████   49 / 49   (100 %)
+En cours  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0 / 49
 A faire   ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    0 / 49
 ```
 
-✅ validé  ·  🟠 en cours  ·  ⬜ à faire  —  *mise à jour du 14/12/2026* (les jalons 49 à 54 sont ceux du parcours IoM, pas le nôtre)
+✅ validé  ·  🟠 en cours  ·  ⬜ à faire  —  *mise à jour du 15/12/2026* (les jalons 49 à 54 sont ceux du parcours IoM, pas le nôtre)
+
+**Prochaines étapes :** démo le 16/12 (préparée), rapport de synthèse en cours de rédaction.
 
 <table>
 <tr><th>Gestion de projet</th><th>Réseau</th><th>Virtualisation</th></tr>
@@ -162,7 +164,7 @@ A faire   ░░░░░░░░░░░░░░░░░░░░░░░�
 | ✅ | J1 Carte mentale |
 | ✅ | J2 Kanban Vikunja |
 | ✅ | J3 Gantt Vikunja |
-| 🟠 | J4 Gestion de configuration (ce dépôt) |
+| ✅ | J4 Gestion de configuration (ce dépôt) |
 | ✅ | J5 Plan d'adressage |
 
 </td><td>
@@ -178,7 +180,7 @@ A faire   ░░░░░░░░░░░░░░░░░░░░░░░�
 | ✅ | J15 NAT EDGE / WANRTR |
 | ✅ | J16 Accès DMZ |
 | ✅ | J17 NAT/PAT VPN |
-| 🟠 | J48 Filtrage REMFW |
+| ✅ | J48 Filtrage REMFW |
 
 </td><td>
 
@@ -254,7 +256,7 @@ A faire   ░░░░░░░░░░░░░░░░░░░░░░░�
 | EDGE1 | 🏢 HQ | [HQ/reseau/EDGE1.cfg](HQ/reseau/EDGE1.cfg) | Dylan | ✅ Fait | 08/12 |
 | EDGE2 | 🏢 HQ | [HQ/reseau/EDGE2.cfg](HQ/reseau/EDGE2.cfg) | Dylan | ✅ Fait | 08/12 |
 | WANRTR | 🌐 INTERNET | [INTERNET/reseau/WANRTR.cfg](INTERNET/reseau/WANRTR.cfg) | Grégoire | ✅ Fait | 08/12 |
-| REMFW | 🏠 REMOTE | [REMOTE/reseau/REMFW.md](REMOTE/reseau/REMFW.md) | Flavio | 🟠 En cours | 14/12 |
+| REMFW | 🏠 REMOTE | [REMOTE/reseau/REMFW.md](REMOTE/reseau/REMFW.md) | Flavio | ✅ Fait | 15/12 |
 | HQWLC | 🏢 HQ | - | Pierre | ✅ Fait | 14/12 |
 
 > Les configs Cisco sont celles de la phase 2 (08/12). Ajouts faits depuis : VLAN 666 (blackhole) sur les ports libres des cœurs, route vers la DMZ via HQFWSRV, NTP. Elles seront remplacées par les sauvegardes Ansible (backup.yml).
@@ -282,7 +284,7 @@ A faire   ░░░░░░░░░░░░░░░░░░░░░░░�
 |---|---|
 | ESXi du HQ (VM HQ) | ✅ Fait (jalons 6, 9, 11) |
 | Proxmox site INTERNET (DNSSRV, INETSRV, INETCLT, VPNCLT) | ✅ Fait |
-| Proxmox site REMOTE (REMFW, REMDCSRV, REMINFRASRV, REMCLT) | 🟠 En cours |
+| Proxmox site REMOTE (REMFW, REMDCSRV, REMINFRASRV, REMCLT) | ✅ Fait |
 
 ---
 
@@ -361,5 +363,5 @@ SAE501-Groupe10/
 
 <div align="center">
 <br>
-<sub>SAE501 · Groupe 10 · BUT3 R&T · IUT Belfort-Montbéliard · dernière mise à jour : 14/12/2026</sub>
+<sub>SAE501 · Groupe 10 · BUT3 R&T · IUT Belfort-Montbéliard · dernière mise à jour : 15/12/2026</sub>
 </div>

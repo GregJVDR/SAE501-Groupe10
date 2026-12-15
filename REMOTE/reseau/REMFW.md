@@ -1,6 +1,6 @@
 # REMFW - pare-feu du site REMOTE
 
-**Etat : En cours.** pfSense CE 2.7.2 (VM sur le Proxmox du site Remote). pfSense garde sa config dans un fichier XML qu'on ne peut pas exporter proprement ici (il contient les mots de passe), donc on note les réglages importants.
+**Etat : Fait.** pfSense CE 2.7.2 (VM sur le Proxmox du site Remote). pfSense garde sa config dans un fichier XML qu'on ne peut pas exporter proprement ici (il contient les mots de passe), donc on note les réglages importants.
 
 ## Interfaces
 
@@ -29,4 +29,4 @@ Règles sur le WAN :
 3. ping (echo request)
 4. tout le reste bloqué et journalisé (règle par défaut)
 
-Reste : tests complets du filtrage depuis HQ une fois REMDCSRV prêt.
+Test : depuis HQ, le port 53 de REMDCSRV répond, le port 5985 est bloqué et on le voit dans filter.log.
